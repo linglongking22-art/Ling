@@ -1,0 +1,2 @@
+# Ling
+Saya suka github
